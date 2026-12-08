@@ -1,5 +1,48 @@
 # Changelog
 
+## [1.9.0](https://github.com/MohOma19/go2/compare/v1.8.3...v1.9.0) (2026-12-08)
+
+
+### Features
+
+* :rocket: add initial project structure with Docker support and CI workflows ([3f72fea](https://github.com/MohOma19/go2/commit/3f72fea3aa7c7f4f6af1ec28abc272bf1cc3291d))
+* :rocket: Add initial project structure with Docker support and CI workflows ([b7a4281](https://github.com/MohOma19/go2/commit/b7a42819141c960bab95115c847ca27833b1d96c))
+* :sparkles: add development requirements, update Dockerfile, and enhance README for improved setup and configuration ([4d8143d](https://github.com/MohOma19/go2/commit/4d8143d66ee0c9f5744f1705b75d3f21d3ad9271))
+* :sparkles: add initial configuration files, Docker support, and error handling ([db24f39](https://github.com/MohOma19/go2/commit/db24f3979d56fe3c25abc5f08b3168b85b29c6f2))
+* ✨ :rocket: add advanced features, security updates and additional documentation ([e778e09](https://github.com/MohOma19/go2/commit/e778e094ae142e48f55b3700620f85e7e4efe655))
+* add incremental sync mode and emoji stripping options; enhance error handling and directory permissions ([5150220](https://github.com/MohOma19/go2/commit/5150220df726eef2a56fc8f21a9778476bd6201e))
+* add incremental sync mode and emoji stripping options; enhance error handling and directory permissions ([#105](https://github.com/MohOma19/go2/issues/105)) ([55e868e](https://github.com/MohOma19/go2/commit/55e868ee0228e2b54aa9ee8c6823ed7f183aae23))
+* Implement GoFile premium account token support and web fallback for error-notPremium ([06b9f30](https://github.com/MohOma19/go2/commit/06b9f3054bdd60024fc07ed7fe82b6d18373b28b))
+* implement sessionStorage for saving and loading last download path ([9a1f1c7](https://github.com/MohOma19/go2/commit/9a1f1c7eaeec55d11c5229e034930bf0a5f98350))
+* implement sessionStorage for saving and loading last download path ([3d7366f](https://github.com/MohOma19/go2/commit/3d7366f1b0e4fe8f51766af3468711834efd7699))
+* update changelog for version 1.5.0 and add incremental sync mode with emoji stripping options ([ae69bdb](https://github.com/MohOma19/go2/commit/ae69bdbd387c5c66e2755989c3ee4696c1b7f570))
+* update gofile-dl to latest api requirements and add in tests. ([8190d90](https://github.com/MohOma19/go2/commit/8190d908d0194d739664313ada939879771ba67a))
+* update gofile-dl to latest api requirements and add in tests. ([#103](https://github.com/MohOma19/go2/issues/103)) ([3c9c520](https://github.com/MohOma19/go2/commit/3c9c5201f1baf430ac13c244eff49b8cf8992a94))
+* update readme ([8f2a9c8](https://github.com/MohOma19/go2/commit/8f2a9c86cf78325c6255c5c0e2099f244ca614a8))
+* update readme ([0b24944](https://github.com/MohOma19/go2/commit/0b24944e6966ed955b63d0a529b7f0a88b83463d))
+
+
+### Bug Fixes
+
+* :sparkles: update requirements.txt to include core dependencies, Flask extensions, configuration tools, system monitoring, and security packages ([e4e74e6](https://github.com/MohOma19/go2/commit/e4e74e6257e4bca5527cd5f395435e853afbc925))
+* **ci:** ignore hadolint DL3066 (named USER vs numeric UID) ([#187](https://github.com/MohOma19/go2/issues/187)) ([6c6e916](https://github.com/MohOma19/go2/commit/6c6e9168f03499040ade3b39ace4150a3ffaa590))
+* **ci:** remove colliding concurrency group; fix docs-skip condition for PRs ([#151](https://github.com/MohOma19/go2/issues/151)) ([7814a3e](https://github.com/MohOma19/go2/commit/7814a3e4d2bf078974e785bda404eb1f4044fd5a))
+* **ci:** stop ruff and hadolint failing the Lint workflow on every push ([#183](https://github.com/MohOma19/go2/issues/183)) ([a5caee8](https://github.com/MohOma19/go2/commit/a5caee86bcf9fcc1dc444b4dd3829d9906607b6d))
+* clean up file display logic by removing redundant code and improving readability ([0668f06](https://github.com/MohOma19/go2/commit/0668f069b25221eb3eb795882d3112258e187cb8))
+* enhance task display with hierarchical file structure and scroll position restoration ([64b3af1](https://github.com/MohOma19/go2/commit/64b3af174e426cf753c287e6d86f496c3a9258b1))
+* fix duplicate lines ([4074cfe](https://github.com/MohOma19/go2/commit/4074cfeb1794eee264c18c4a885a28dbbf732b81))
+* fix duplicate lines ([391e8c1](https://github.com/MohOma19/go2/commit/391e8c1368494334bdcae3e951316be3d132e611))
+* Implement GoFile premium account token support and web fallback ([1bb2b0a](https://github.com/MohOma19/go2/commit/1bb2b0a566239797010546fb40f224de47be5c1e))
+* Implement sessionStorage for last download path ([646c20e](https://github.com/MohOma19/go2/commit/646c20e3c96e4defe497fe06315fcb6d6e06f59a))
+* improve error message for writable output directory check ([229ad40](https://github.com/MohOma19/go2/commit/229ad406fd37568b1f49b630cdba2f67595bf291))
+* Improve timeout handling and retry logic for API requests ([c16666c](https://github.com/MohOma19/go2/commit/c16666c660bedf1b98c63cd395a8c52a6ef8ead2))
+* Improve timeout handling and retry logic for API requests ([1b94def](https://github.com/MohOma19/go2/commit/1b94def8fcece24f0ef319a9690a4bc360ea4009))
+* remove duplicate keys in health check response ([f59e5f0](https://github.com/MohOma19/go2/commit/f59e5f05b259f95960fb535ec2383aea7e0dc2c9))
+* remove redundant parameters from download_task function call ([52251ff](https://github.com/MohOma19/go2/commit/52251ffb33bc82837f8c95811e30a903dd928f04))
+* remove redundant parameters from start_download function ([f15fb15](https://github.com/MohOma19/go2/commit/f15fb153cff852919693e13ceea3a7aa2a752f1f))
+* update download task progress display to include current folder and download speed ([c7c87fe](https://github.com/MohOma19/go2/commit/c7c87fe496226eebc383ca62e9cec3190c3ea511))
+* wrong filename ([f567527](https://github.com/MohOma19/go2/commit/f567527d9c479f0db3984ddcc6fd701df1c04b04))
+
 ## [1.8.3](https://github.com/martadams89/gofile-dl/compare/v1.8.2...v1.8.3) (2026-09-07)
 
 ### Bug Fixes
